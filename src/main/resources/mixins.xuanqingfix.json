@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.fufusuperba.xuanqingfix.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "mixins.xuanqingfix.refmap.json",
+  "mixins": [
+    "XuanqingModBlocksMixin"
+  ],
+  "server": [
+    "PlaqueBlockServerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

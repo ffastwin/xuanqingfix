@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="xuanqingfix"
+version="1.0"
+displayName="Xuanqing Server Fix"
+authors="FuFusuperBa"
+description='''
+Fixes xuanqing mod crashing on dedicated server by intercepting client-only block registrations via Mixin.
+'''
+
+[[dependencies.xuanqingfix]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.xuanqingfix]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.xuanqingfix]]
+    modId="xuanqing"
+    mandatory=true
+    versionRange="[1.1.10,)"
+    ordering="BEFORE"
+    side="SERVER"
