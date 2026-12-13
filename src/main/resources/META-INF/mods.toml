@@ -28,6 +28,6 @@ Fixes xuanqing mod crashing on dedicated server by intercepting client-only bloc
 [[dependencies.xuanqingfix]]
     modId="xuanqing"
     mandatory=true
-    versionRange="[1.1.10,)"
+    versionRange="[1.0.0,)"
     ordering="BEFORE"
     side="SERVER"
